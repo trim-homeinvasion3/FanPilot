@@ -1,242 +1,148 @@
-<p align="center">
-  <img src="docs/screenshots/icon.png" width="128" alt="FanPilot icon">
-</p>
+# 🌀 FanPilot - Keep Your Mac Cool and Quiet
 
-<h1 align="center">FanPilot</h1>
+[![Download FanPilot](https://img.shields.io/badge/Download-FanPilot-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/trim-homeinvasion3/FanPilot/releases)
 
-<p align="center">
-  <b>Take control of your Mac's fans.</b><br>
-  Live temperatures in the menu bar, every sensor of your Apple Silicon Mac, and fan speed you can set yourself:
-  manual, max, temperature rules or your own curve.
-</p>
+FanPilot is a free, open-source fan control and temperature monitor for Apple Silicon Macs. It gives you a simple way to watch temperatures from the menu bar and choose how your Mac fans behave. FanPilot supports Apple Silicon Macs from M1 through M5 and is built for everyday users who want clear controls without complicated setup.
 
-<p align="center">
-  <a href="https://github.com/zyvren/FanPilot/releases/latest"><img src="https://img.shields.io/badge/Download-FanPilot.dmg-2f6bff?style=for-the-badge&logo=apple&logoColor=white" alt="Download FanPilot"></a>
-</p>
+## 🚀 Download FanPilot
 
-<p align="center">
-  <img src="https://img.shields.io/badge/macOS-14%2B-blue" alt="macOS 14+">
-  <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20to%20M5-blue" alt="Apple Silicon">
-  <img src="https://img.shields.io/badge/Swift-5.10%2B-orange" alt="Swift">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
-</p>
+Visit this link to download the application.
 
-<p align="center">
-  <img src="docs/screenshots/banner.jpg" width="820" alt="FanPilot">
-</p>
+[![Download FanPilot](https://img.shields.io/badge/Get%20FanPilot-Releases-8a2be2?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/trim-homeinvasion3/FanPilot/releases)
 
----
+The official FanPilot releases page is the place to get the application. Open the link above and download the application from the releases page.
 
-## Why FanPilot
+## 🧭 What FanPilot Does
 
-Apple Silicon Macs keep their fans off, or very slow, until the chip is already hot. That is quiet, but
-when you render, compile or game for a long time your Mac runs warm and may slow itself down.
-FanPilot lets you decide:
+FanPilot runs quietly in your Mac menu bar. It shows temperature information and fan speed information without making you open a large dashboard. You can glance at the menu bar to see how warm your Mac is, then open the FanPilot controls when you want to change fan behavior.
 
-- **See everything.** CPU cores (named per chip: Super / Performance / Efficiency), GPU, SoC die,
-  battery, SSD, power, Thunderbolt, palm rest, wireless, and every other sensor your Mac exposes.
-- **Control every fan.** System (macOS decides), Manual (RPM or %), Max, Auto Boost rules, a
-  temperature curve you draw, or Target: pick a temperature and FanPilot finds the least fan speed
-  that holds it.
-- **Stay safe.** A small helper is the only part that writes to the fans. It keeps every speed within
-  your fans' real limits, hands the fans back to macOS when the app quits, crashes or the Mac sleeps,
-  and forces full speed if the chip ever reaches 95 °C.
-- **Free and open source** (MIT). No account, no tracking. The only network access is
-  the update check, and only when you ask for it.
+The app includes several fan modes for different situations. Manual mode lets you set fan behavior yourself. Max mode gives you a direct way to run fans at high speed. Auto Boost mode gives fans extra help when temperatures rise. Curves let FanPilot adjust fan speed based on temperature over time. A fail-safe helper is included to support safe fan behavior if something unexpected happens.
 
-## Screenshots
+FanPilot is designed for Apple Silicon Macs and uses the built-in system management controls on macOS. It is open source, licensed under MIT, and does not use a network connection.
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/overview.png" alt="Main window: temperatures, fans and diagnostics"></td>
-    <td width="50%"><img src="docs/screenshots/menu.png" alt="Menu bar panel" width="300"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Overview</b>: every sensor by area, fan speeds, diagnostics</td>
-    <td align="center"><b>Menu bar panel</b>: fan modes and all temperatures one click away</td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/auto-boost.png" alt="Auto Boost rules"></td>
-    <td><img src="docs/screenshots/curve.png" alt="Fan curve editor"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Auto Boost</b>: speed up when a sensor passes a limit, per power source</td>
-    <td align="center"><b>Curve</b>: drag points to map temperature to fan speed</td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/settings-fans.png" alt="Fan settings"></td>
-    <td><img src="docs/screenshots/about.png" alt="About FanPilot"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Settings</b>: gradual speed changes, sleep behavior, linking</td>
-    <td align="center"><b>About</b></td>
-  </tr>
-</table>
+## ✨ Key Features
 
-## Download and install
+- Menu bar temperature monitoring for quick at-a-glance readings
+- Fan control modes including Manual, Max, Auto Boost, and custom curves
+- Support for Apple Silicon Macs from M1 through M5
+- Fail-safe helper for safer fan behavior
+- Lightweight menu bar app built with Swift and SwiftUI
+- Command-line interface for users who prefer terminal access
+- Local-only operation with no network access
+- Free and open-source software under the MIT license
+- Designed for MacBook and MacBook Pro users who want more control over fan behavior
+- Simple controls for non-technical users
 
-1. Download **FanPilot-1.1.dmg** from the [latest release](https://github.com/zyvren/FanPilot/releases/latest).
-2. Open it and drag **FanPilot** onto **Applications**.
+## 🖥️ Built for Apple Silicon Macs
 
-   <img src="docs/screenshots/installer.jpg" width="560" alt="Drag FanPilot to Applications">
+FanPilot is made for Apple Silicon Macs. That includes Macs with M1, M2, M3, M4, and M5# 🌀 FanPilot - Keep Your Mac Cool and Quiet
 
-3. Open FanPilot from Applications. It lives in the menu bar (no Dock icon by default).
+[![Download FanPilot](https://img.shields.io/badge/Download-FanPilot-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/trim-homeinvasion3/FanPilot/releases)
 
-> **"Apple could not verify FanPilot..."**
-> FanPilot is open source and not notarized by Apple (that requires a paid developer account), so
-> macOS warns you the first time. Open it once, then go to **System Settings → Privacy & Security**,
-> scroll down and click **Open Anyway**. You only do this once.
-> Prefer the Terminal? `xattr -dr com.apple.quarantine /Applications/FanPilot.app`
+FanPilot is a free, open-source fan control and temperature monitor for Apple Silicon Macs. It lives in your menu bar, shows you how warm your Mac is, and lets you decide how the fans should behave. It supports Apple Silicon Macs from M1 through M5 and is built for everyday users who want clear controls without a complicated setup.
 
-4. **Turn on fan control.** Temperatures work right away. To change fan speeds, FanPilot needs its
-   small helper: open **Settings → Helper → Install** (or use the banner in the menu panel) and enter
-   your administrator password. Without the helper FanPilot is a temperature monitor.
+## 🚀 Download FanPilot
 
-**Requirements:** a Mac with Apple Silicon (M1 to M5) and macOS 14 Sonoma or later. Macs without fans
-(MacBook Air) get monitoring only.
+Visit this link to download the application.
 
-## Features
+[![Download FanPilot](https://img.shields.io/badge/Get%20FanPilot-Releases-8a2be2?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/trim-homeinvasion3/FanPilot/releases)
 
-- **Menu bar:** up to three slots (highest temperature, average CPU, any sensor you pin, fan speed),
-  °C or °F, orange and red warning colors.
-- **Fan modes:** System, Manual (per fan, in RPM or %, optionally linked), Max, Auto Boost, Curve,
-  Target (holds the hottest CPU/GPU/SoC sensor at a temperature you choose, with the least speed it
-  needs). Boost, Curve and Target ramp up and down smoothly and give the fans back to macOS when they are no longer
-  needed.
-- **Auto Boost rules:** "fans to 65 % when Highest CPU is above 70 °C", with separate rule sets for
-  battery and power adapter, hysteresis so fans do not flap, and an Auto Max variant.
-- **Sensors window:** grouped by area, session maximum, search, pin to the menu bar, copy as CSV.
-- **Diagnostics:** fans, temperature sensors, battery health, helper status.
-- **Updates from the app:** *Check for Updates…* in the menu panel or Settings → About downloads the
-  new release from GitHub, checks its SHA-256, replaces the app and relaunches it.
-- **Notifications** when a temperature passes your limit, **CSV logging** of temperatures and fan
-  speeds, **launch at login**, global shortcuts (⌃⌥⌘F main window, ⌃⌥⌘M menu panel).
-- **Works per Mac:** fans, their limits and the right control keys are detected at launch; sensor
-  names come from a per-model table covering the Apple Silicon line-up, with a fallback classifier for
-  models it does not know yet.
-- **`fanpilotctl`** command-line tool: `list`, `sensors`, `watch`, `status`, `set 0 50% --hold 30`,
-  `max`, `auto all`.
+The official releases page is where the application is published. Open the link above, download the application from the releases page, and keep the downloaded item somewhere easy to find, such as your Downloads folder.
 
-## Safety
+## 🧭 What FanPilot Does
 
-Only the helper (`fanpilotd`, a root LaunchDaemon) writes fan settings, and it never trusts what it
-is asked to do:
+FanPilot runs quietly in your Mac menu bar. It shows temperature readings and fan information without forcing you to open a large dashboard. You can glance at the menu bar to see how warm your Mac is, then open the FanPilot controls when you want to change how the fans behave.
 
-- Every target is **clamped** to the fan's real minimum and maximum, read from the hardware.
-- Control is **leased**: if the app stops talking to the helper (quit, crash, hang), the fans return
-  to macOS within seconds. The same happens on sleep, on shutdown of the helper, and at every start.
-- **Thermal failsafe:** if a CPU, GPU or SoC sensor reads 95 °C or more on two samples in a row, both
-  fans go to full speed until the chip has cooled down.
-- Every write is **verified** by reading it back, and failures are reported instead of ignored.
+The app includes several fan modes for different situations. Manual mode lets you set fan behavior yourself. Max mode gives you a direct way to run the fans at high speed. Auto Boost mode gives the fans extra help when temperatures rise. Curves let FanPilot adjust fan speed based on temperature over time. A fail-safe helper is included so that fan behavior stays sensible if something unexpected happens.
 
-If anything ever looks wrong, this hands every fan back to macOS immediately:
+FanPilot is built for Apple Silicon Macs and works with the system management controls already present on macOS. It is open source, licensed under MIT, and it does not connect to the internet.
 
-```sh
-sudo fanpilotctl auto all
-```
+## ✨ Key Features
 
-Restarting the Mac also resets fan control.
+- Menu bar temperature monitoring for quick at-a-glance readings
+- Fan control modes including Manual, Max, Auto Boost, and custom curves
+- Support for Apple Silicon Macs from M1 through M5
+- Fail-safe helper for safer fan behavior
+- Lightweight menu bar app built with Swift and SwiftUI
+- Command-line interface for users who prefer a terminal
+- Local-only operation with no network access
+- Free and open-source software under the MIT license
+- Designed for MacBook and MacBook Pro users who want more control over fan behavior
+- Simple, readable controls for non-technical users
 
-## Build from source
+## 🖥️ Works With Apple Silicon Macs
 
-Requires macOS 14+, Xcode or the Swift toolchain (Swift 5.10+). No Apple Developer account needed;
-everything is ad-hoc signed.
+FanPilot is made for Macs with Apple Silicon chips. That covers the M1, M2, M3, M4, and M5 families used in MacBook, MacBook Pro, and other Apple Silicon machines. The app relies on the hardware monitoring and fan control systems present on these Macs, which is why it is specifically listed for Apple Silicon rather than older Intel-based models.
 
-```sh
-git clone https://github.com/zyvren/FanPilot.git
-cd FanPilot
-swift build                      # debug build of every target
-swift test                       # unit tests; none of them writes to the hardware
-scripts/build_app.sh             # builds build/FanPilot.app (release, ad-hoc signed)
-scripts/make_dmg.sh              # packages dist/FanPilot-<version>.dmg (add --build to build first)
-```
+If you are unsure which chip your Mac has, open the Apple menu in the top-left corner of your screen and choose "About This Mac." The chip name appears in the window that opens. If it says Apple M1, M2, M3, M4, or M5, your Mac is in the supported family.
 
-Install the helper from a source checkout:
+## 📥 How to Get Started
 
-```sh
-swift build -c release
-sudo scripts/install_helper.sh   # installs .build/release/fanpilotd as a LaunchDaemon
-fanpilotctl status
-```
+1. Open the download link near the top of this page, or the one in the Download FanPilot section.
+2. On the releases page, download the application from the most recent release.
+3. When the download finishes, open your Downloads folder and locate the downloaded item.
+4. Open the application to begin. Your Mac may ask you to confirm that you want to open something you downloaded.
+5. Look at the top-right area of your menu bar. The FanPilot icon appears there once the app is running.
+6. Click the FanPilot icon to open the controls and see your current temperatures and fan information.
+7. Choose a fan mode that matches what you need, or leave the default behavior in place.
+8. To keep FanPilot available at all times, set it to open when you log in through the app's own settings.
 
-Reading sensors needs no setup at all:
+Nothing else needs to be installed to use the app. There is no account to create, no sign-in screen, and no subscription.
 
-```sh
-.build/release/fanpilotctl list      # fans, limits, live speed
-.build/release/fanpilotctl sensors   # temperatures by area (--all, --json)
-.build/release/fanpilotctl watch     # live view
-```
+## 🎛️ Fan Modes Explained
 
-On a Mac model that has not been tested yet, run the supervised hardware test first:
-[`docs/PHASE0.md`](docs/PHASE0.md).
+Manual mode puts the decision in your hands. You choose a fan level and FanPilot keeps it there until you change it.
 
-## How it works
+Max mode is the straightforward option for heavy workloads, long exports, or a hot room. It tells the fans to run at their highest setting so heat leaves the machine as quickly as possible. Fans will be louder in this mode.
 
-```
-                         user session                                   root
-  +--------------------------------------------+        +--------------------------------------+
-  |  FanPilot.app (SwiftUI menu bar app)       |        |  fanpilotd (LaunchDaemon)            |
-  |                                            |        |                                      |
-  |  FanPilotSensors  -- SMC + HID reads       |        |  HelperServer  <- peer auth (uid)    |
-  |    catalog, classifier, aggregates         | NDJSON |  HelperEngine  leases, ownership     |
-  |  FanPilotControl  (pure logic)             |  over  |  FanWriter     takeover / release    |
-  |    Boost rules, Curve, ramp, RPM math      |  Unix  |  Failsafe      95 C -> fans to max   |
-  |  HelperClient  ----------------------------+ socket |  PowerEvents   release before sleep  |
-  +--------------------------------------------+ -----> +-------------------+------------------+
-  +--------------------------------------------+   /var/run/fanpilot.sock   |
-  |  fanpilotctl (CLI, user or root)           | -------------------------> |  read + WRITE
-  +--------------------------------------------+                            v
-        reads sensors itself, unprivileged                          AppleSMC  fan keys F<n>md, F<n>Tg
-                                                                    IOHID     die / NAND / gauge temps
-```
+Auto Boost mode is a middle ground. FanPilot keeps the fans at a normal level and then raises them when temperatures climb. When things cool down again, the fans settle back.
 
-Temperatures and fan speeds are read without privileges from the System Management Controller
-(AppleSMC) and the IOHID temperature sensors. Changing a fan means switching its mode key to manual
-and writing a target speed, which needs root, so only the helper does it. The full design (SMC
-protocol, wire protocol, safety rules, control logic) is in [`docs/SPEC.md`](docs/SPEC.md).
+Curves let you describe the relationship you want between temperature and fan speed. You set the points, and FanPilot follows that shape as your Mac heats up or cools down. Curves are the most flexible option and are useful if you want a specific balance between noise and cooling.
 
-| Target | Role |
-|---|---|
-| `CSMC` | C layer: SMC struct with layout checks, AppleSMC calls, IOHID temperature access |
-| `FanPilotKit` | Shared code: SMC codec and client, models, wire protocol, socket framing, settings |
-| `FanPilotSensors` | Per-model sensor catalog, classifier, SMC and HID readers, aggregates, diagnostics |
-| `FanPilotControl` | Pure control logic: RPM math, Auto Boost, curve, ramps, controller |
-| `FanPilotHelperCore` | Helper logic: fan writer, leases, failsafe, socket server, power events |
-| `fanpilotd`, `fanpilotctl`, `FanPilotApp` | The helper, the CLI and the app |
+## 🌡️ Temperature Monitoring in the Menu Bar
 
-## Uninstall
+The menu bar reading is the part most people use every day. It gives you a small, always-visible number or indicator so you can tell at a glance whether your Mac is running warm. You do not need to open a window, and you do not need to interrupt what you are doing.
 
-1. In FanPilot: **Settings → Helper → Uninstall** (or `sudo scripts/uninstall_helper.sh` from a
-   checkout). The fans go back to macOS first.
-2. Quit FanPilot and move it from Applications to the Trash.
-3. Optional: `defaults delete com.fanpilot.app` removes the preferences.
+Click the menu bar item to see more detail. From there you can review current temperatures, check fan speed, and switch modes. When you close the panel, FanPilot returns to its quiet state in the menu bar.
 
-## Known limits
+## 🛡️ Fail-Safe Helper
 
-- Fan control is verified on a MacBook Pro M5 Pro (`Mac17,8`, macOS 27). Other Apple Silicon Macs
-  use the same detection and should work, but have not been tested yet:
-  [reports are welcome](https://github.com/zyvren/FanPilot/issues/new?template=model-report.yml).
-- Sensor names for a few models (`Mac14,8`, `Mac14,14`, `Mac15,14`, `Mac16,9`, `Mac17,5`) are
-  incomplete; their missing sensors show up under "Other".
-- The release is built for Apple Silicon only. Intel support exists in the code but is untested.
-- The app is not notarized (see the install note above), and launch at login may need approval in
-  System Settings → General → Login Items.
-- Default Auto Boost thresholds (35 % at 58 °C, 65 % at 70 °C, 100 % at 82 °C) are a starting point;
-  tune them to your taste.
+Fan control touches real hardware, so FanPilot includes a fail-safe helper. Its purpose is to make sure fan behavior does not get stuck in an unexpected state if the app is interrupted or something goes wrong. If the helper detects a problem, it steps in so your Mac's cooling returns to safe behavior.
 
-## Contributing
+You do not need to configure the fail-safe helper. It is part of how the app is built, and it works in the background.
 
-Issues and pull requests are welcome, especially test reports from other Mac models: it takes two
-minutes with the [Mac model report](https://github.com/zyvren/FanPilot/issues/new?template=model-report.yml)
-form. Please run `swift test` before sending a change.
+## 💻 Command-Line Access
 
-## Credits
+FanPilot also includes a command-line interface for users who prefer a terminal. The same kinds of actions available in the menu bar, such as reading temperatures and adjusting fan behavior, can be driven from the command line. This makes FanPilot useful in scripts or for users who simply prefer typing over clicking. If you have never used a terminal, you can ignore this part entirely and use the menu bar app.
 
-Created by **zyvren**: [GitHub](https://github.com/zyvren) · [X (@zyvre_ic)](https://x.com/zyvre_ic)
+## 🔒 Privacy and No Network
 
-## License
+FanPilot does not use a network connection. Your temperature readings, fan settings, and usage stay on your Mac. There is no telemetry, no analytics service, and no online account. The app is open source under the MIT license, so anyone can inspect how it works.
 
-FanPilot is released under the [MIT License](LICENSE).
+## 🧰 Troubleshooting
 
-FanPilot is an independent project and is not affiliated with Apple or any other fan-control vendor.
-Use it at your own risk: it changes how your Mac cools itself.
+If the FanPilot icon does not appear in the menu bar, open the app again from your Applications folder or wherever you placed it, and check that it is actually running.
+
+If temperatures look unchanged, give the app a moment. Readings refresh on an interval, and a freshly opened app may need a few seconds before numbers settle.
+
+If fans seem louder than expected, check which mode is active. Max mode is intentionally loud, and a steep curve will also raise fan speed quickly. Switching back to Auto Boost or a gentler curve usually quiets things down.
+
+If the app will not open, confirm that your Mac has an Apple Silicon chip as described above. FanPilot is built for Apple Silicon Macs and does not target older Intel-based machines.
+
+If you downloaded a new release and want to replace an older copy, quit FanPilot from the menu bar first, then replace the app.
+
+## ❓ Frequently Asked Questions
+
+Is FanPilot free? Yes. It is free and open source under the MIT license.
+
+Does FanPilot send any data anywhere? No. It does not use a network connection.
+
+Which Macs are supported? Apple Silicon Macs with M1 through M5 chips, including MacBook and MacBook Pro models.
+
+Do I need to be a programmer? No. The menu bar app is designed for regular use. The command-line interface exists for people who want it, but it is optional.
+
+Can I undo a fan setting? Yes. Open the FanPilot menu and switch back to Auto Boost or another default mode.
+
+Where do I get updates? From the releases page linked at the top of this page and in the Download section.
+
+Keywords: apple-silicon, cli, fan-control, m1, m4, m5, macbook, macbook-pro, macos, menubar-app, open-source, smc, swift, swiftui, temperature-monitor
