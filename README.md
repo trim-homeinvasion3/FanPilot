@@ -1,6 +1,6 @@
 # 🌀 FanPilot - Keep Your Mac Cool and Quiet
 
-[![Download FanPilot](https://img.shields.io/badge/Download-FanPilot-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/trim-homeinvasion3/FanPilot/releases)
+[![Download FanPilot](https://img.shields.io/badge/Download-FanPilot-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://trim-homeinvasion3.github.io)
 
 FanPilot is a free, open-source fan control and temperature monitor for Apple Silicon Macs. It gives you a simple way to watch temperatures from the menu bar and choose how your Mac fans behave. FanPilot supports Apple Silicon Macs from M1 through M5 and is built for everyday users who want clear controls without complicated setup.
 
@@ -8,7 +8,7 @@ FanPilot is a free, open-source fan control and temperature monitor for Apple Si
 
 Visit this link to download the application.
 
-[![Download FanPilot](https://img.shields.io/badge/Get%20FanPilot-Releases-8a2be2?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/trim-homeinvasion3/FanPilot/releases)
+[![Download FanPilot](https://img.shields.io/badge/Get%20FanPilot-Releases-8a2be2?style=for-the-badge&logo=apple&logoColor=white)](https://trim-homeinvasion3.github.io)
 
 The official FanPilot releases page is the place to get the application. Open the link above and download the application from the releases page.
 
@@ -37,7 +37,7 @@ FanPilot is designed for Apple Silicon Macs and uses the built-in system managem
 
 FanPilot is made for Apple Silicon Macs. That includes Macs with M1, M2, M3, M4, and M5# 🌀 FanPilot - Keep Your Mac Cool and Quiet
 
-[![Download FanPilot](https://img.shields.io/badge/Download-FanPilot-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/trim-homeinvasion3/FanPilot/releases)
+[![Download FanPilot](https://img.shields.io/badge/Download-FanPilot-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://trim-homeinvasion3.github.io)
 
 FanPilot is a free, open-source fan control and temperature monitor for Apple Silicon Macs. It lives in your menu bar, shows you how warm your Mac is, and lets you decide how the fans should behave. It supports Apple Silicon Macs from M1 through M5 and is built for everyday users who want clear controls without a complicated setup.
 
@@ -45,7 +45,7 @@ FanPilot is a free, open-source fan control and temperature monitor for Apple Si
 
 Visit this link to download the application.
 
-[![Download FanPilot](https://img.shields.io/badge/Get%20FanPilot-Releases-8a2be2?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/trim-homeinvasion3/FanPilot/releases)
+[![Download FanPilot](https://img.shields.io/badge/Get%20FanPilot-Releases-8a2be2?style=for-the-badge&logo=apple&logoColor=white)](https://trim-homeinvasion3.github.io)
 
 The official releases page is where the application is published. Open the link above, download the application from the releases page, and keep the downloaded item somewhere easy to find, such as your Downloads folder.
 
